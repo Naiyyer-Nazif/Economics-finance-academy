@@ -2,201 +2,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Economics & Finance Academy</title>
-  <link rel="stylesheet" href="assets/css/main.css">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn economics and finance through articles, calculators and interactive labs.">
 
   <title>Economics & Finance Academy</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+  <meta name="description" content="Learn economics, finance, banking, investing and financial markets through practical educational resources.">
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f6f7f9;
-      color: #172033;
-    }
-
-    header {
-      background: #173b57;
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: 25px;
-    }
-
-    nav {
-      background: #102c42;
-      padding: 14px;
-      text-align: center;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 10px;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 35px auto;
-      padding: 20px;
-    }
-
-    .hero {
-      background: white;
-      padding: 35px 22px;
-      border-radius: 12px;
-      text-align: center;
-    }
-
-    .hero h2 {
-      color: #173b57;
-      font-size: 30px;
-    }
-
-    .hero p {
-      line-height: 1.7;
-      color: #687386;
-    }
-
-    .button {
-      display: inline-block;
-      background: #b38a4c;
-      color: white;
-      padding: 12px 22px;
-      border-radius: 6px;
-      text-decoration: none;
-      margin-top: 12px;
-    }
-
-    .section-title {
-      margin-top: 35px;
-      color: #173b57;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 15px;
-    }
-
-    .card {
-      background: white;
-      padding: 22px;
-      border-radius: 10px;
-      border: 1px solid #e3e7ed;
-    }
-
-    .card h3 {
-      color: #173b57;
-    }
-
-    footer {
-      background: #173b57;
-      color: white;
-      text-align: center;
-      padding: 22px;
-      margin-top: 45px;
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
 
-<body>
+<body id="top">
 
-  <header>
+  <!-- HEADER -->
+  <header class="site-header">
     <h1>Economics & Finance Academy</h1>
-    <p>Understand Money. Understand the World.</p>
+    <p>Your Gateway to Economics and Financial Knowledge</p>
   </header>
 
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="#subjects">Subjects</a>
-    <a href="#about">About</a>
+  <!-- NAVIGATION -->
+  <nav class="site-nav">
+    <a href="#top">Home</a>
+    <a href="#pillars">Subjects</a>
+    <a href="#mission">About</a>
   </nav>
 
-  <main>
+  <main class="container">
 
+    <!-- HERO SECTION -->
     <section class="hero">
-      <h2>Welcome to Your Learning Journey</h2>
+      <h2>Welcome to Economics & Finance Academy</h2>
 
       <p>
-        Explore economics and finance through
-        simple explanations, practical calculators,
-        real-world examples and interactive experiments.
+        Explore the world of economics and finance through
+        structured lessons, practical examples, interactive
+        learning and professional knowledge.
       </p>
 
-      <a class="button" href="#subjects">
-        Explore Subjects
-      </a>
+      <a href="#pillars" class="button">Explore Subjects</a>
     </section>
 
-    <h2 class="section-title" id="subjects">
-      Explore Our Seven Learning Pillars
-    </h2>
+    <!-- LEARNING PILLARS -->
+    <section id="pillars">
 
-    <section class="cards">
+      <h2 class="section-title">Our Seven Learning Pillars</h2>
 
-      <div class="card">
-        <h3>Economics</h3>
-        <p>Understand markets, demand, supply and economic systems.</p>
+      <div class="card-grid">
+
+        <article class="card">
+          <h3>1. Economics</h3>
+          <p>
+            Understand microeconomics, macroeconomics,
+            markets, demand, supply and economic systems.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>2. Personal Finance</h3>
+          <p>
+            Learn budgeting, saving, financial planning,
+            money management and personal wealth basics.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>3. Corporate Finance</h3>
+          <p>
+            Explore business finance, capital budgeting,
+            financial decisions and corporate strategy.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>4. Financial Markets & Investing</h3>
+          <p>
+            Understand stock markets, bonds, investment
+            principles, portfolios and market behaviour.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>5. Accounting & Valuation</h3>
+          <p>
+            Learn accounting fundamentals, financial
+            statements, business valuation and analysis.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>6. Banking, Credit & Monetary Policy</h3>
+          <p>
+            Explore banking systems, loans, credit,
+            central banks and monetary policy.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>7. Risk & Derivatives</h3>
+          <p>
+            Understand financial risk, risk management,
+            derivatives and their applications.
+          </p>
+        </article>
+
       </div>
-
-      <div class="card">
-        <h3>Personal Finance</h3>
-        <p>Learn saving, budgeting, interest and money management.</p>
-      </div>
-
-      <div class="card">
-        <h3>Corporate Finance</h3>
-        <p>Explore business finance, investment and financial decisions.</p>
-      </div>
-
-      <div class="card">
-        <h3>Financial Markets</h3>
-        <p>Discover stocks, bonds, risk and investment concepts.</p>
-      </div>
-
-      <div class="card">
-        <h3>Accounting & Valuation</h3>
-        <p>Understand financial statements and business value.</p>
-      </div>
-
-      <div class="card">
-        <h3>Banking & Monetary Policy</h3>
-        <p>Learn how banks, money and central banks work.</p>
-      </div>
-
-      <div class="card">
-        <h3>Risk & Derivatives</h3>
-        <p>Explore financial risk and derivative concepts.</p>
-      </div>
-
     </section>
 
-    <section id="about">
+    <!-- MISSION -->
+    <section id="mission">
+
       <h2 class="section-title">Our Mission</h2>
-      <p>
-        Our mission is to make economics and finance
-        understandable through structured learning,
-        practical tools and interactive education.
-      </p>
+
+      <div class="card">
+        <p>
+          Our mission is to make economics and finance
+          understandable, practical and accessible through
+          structured educational resources.
+        </p>
+
+        <p>
+          We aim to connect theoretical knowledge with
+          real-world applications and develop strong
+          financial understanding.
+        </p>
+      </div>
+
     </section>
 
   </main>
 
-  <footer>
+  <!-- FOOTER -->
+  <footer class="site-footer">
     <p>Economics & Finance Academy</p>
-    <p>Learn • Explore • Understand</p>
+    <p>Learn. Understand. Apply.</p>
+    <p>&copy; 2026 Economics & Finance Academy</p>
   </footer>
 
 </body>
