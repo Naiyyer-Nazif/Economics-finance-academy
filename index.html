@@ -7,136 +7,575 @@
 
   <title>Economics & Finance Academy</title>
 
-  <meta name="description" content="Learn economics, finance, banking, investing and financial markets through practical educational resources.">
+  <meta name="description" content="Explore economics, personal finance, corporate finance, investing, accounting, banking and financial markets through practical learning.">
 
   <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+    :root {
+      --navy: #102C42;
+      --gold: #C49A5A;
+      --light: #F5F7FA;
+      --white: #FFFFFF;
+      --muted: #687386;
+    }
+
+    body {
+      margin: 0;
+      background: var(--light);
+      color: #172033;
+      font-family: Arial, sans-serif;
+    }
+
+    a { text-decoration: none; }
+
+    .home-header {
+      background: var(--navy);
+      color: white;
+      padding: 20px 5%;
+    }
+
+    .home-header-inner {
+      max-width: 1150px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .brand h1 {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .brand p {
+      margin: 5px 0 0;
+      color: #D5DFE8;
+      font-size: 13px;
+    }
+
+    .home-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .home-nav a {
+      color: white;
+      font-size: 14px;
+    }
+
+    .home-nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero-section {
+      background: linear-gradient(135deg, #102C42, #24516F);
+      color: white;
+      padding: 75px 20px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .hero-tag {
+      color: #E8C995;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .hero-section h2 {
+      font-size: clamp(32px, 6vw, 52px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+
+    .hero-section p {
+      color: #E0E8EF;
+      line-height: 1.8;
+      max-width: 680px;
+      margin: auto;
+    }
+
+    .hero-button {
+      display: inline-block;
+      background: var(--gold);
+      color: white;
+      padding: 13px 24px;
+      border-radius: 6px;
+      margin-top: 25px;
+      font-weight: bold;
+    }
+
+    .home-container {
+      width: min(1100px, 90%);
+      margin: 45px auto;
+    }
+
+    .section-heading {
+      margin-bottom: 22px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: 27px;
+      margin-bottom: 7px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      margin-top: 0;
+      line-height: 1.6;
+    }
+
+    .search-panel {
+      background: white;
+      padding: 25px;
+      border: 1px solid #E3E7ED;
+      border-radius: 12px;
+      margin-top: -1px;
+    }
+
+    .search-panel input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 15px;
+      border: 1px solid #D5DCE5;
+      border-radius: 7px;
+      font-size: 15px;
+    }
+
+    .home-grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+      gap: 18px;
+    }
+
+    .home-card {
+      background: white;
+      border: 1px solid #E3E7ED;
+      border-radius: 10px;
+      padding: 22px;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .home-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 22px #102C4212;
+    }
+
+    .home-card .number {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .home-card h3 {
+      color: var(--navy);
+      margin: 12px 0 8px;
+      font-size: 18px;
+    }
+
+    .home-card p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .resource-section {
+      margin-top: 55px;
+    }
+
+    .resource-label {
+      display: inline-block;
+      color: #8A672F;
+      background: #F8F0E3;
+      padding: 5px 9px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .roadmap-panel {
+      background: var(--navy);
+      color: white;
+      padding: 35px;
+      border-radius: 12px;
+    }
+
+    .roadmap-panel h2 {
+      margin-top: 0;
+    }
+
+    .roadmap-panel p {
+      color: #D5DFE8;
+      line-height: 1.7;
+    }
+
+    .roadmap-panel a {
+      color: #F0CC91;
+      font-weight: bold;
+    }
+
+    .methodology {
+      background: white;
+      border: 1px solid #E3E7ED;
+      border-radius: 12px;
+      padding: 28px;
+      line-height: 1.8;
+    }
+
+    .home-footer {
+      background: #0B1E2D;
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+      margin-top: 60px;
+    }
+
+    .home-footer p {
+      color: #C4D0DA;
+      font-size: 13px;
+    }
+
+    .no-results {
+      display: none;
+      color: var(--muted);
+      padding: 15px 0;
+    }
+
+    @media (max-width: 650px) {
+      .home-header-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .home-nav {
+        justify-content: center;
+        gap: 13px;
+      }
+
+      .hero-section {
+        padding: 55px 18px;
+      }
+
+      .home-container {
+        margin: 32px auto;
+      }
+
+      .roadmap-panel {
+        padding: 25px;
+      }
+    }
+  </style>
 </head>
 
 <body id="top">
 
-  <!-- HEADER -->
-  <header class="site-header">
-    <h1>Economics & Finance Academy</h1>
-    <p>Your Gateway to Economics and Financial Knowledge</p>
+  <header class="home-header">
+    <div class="home-header-inner">
+
+      <div class="brand">
+        <h1>Economics & Finance Academy</h1>
+        <p>Learn. Understand. Apply.</p>
+      </div>
+
+      <nav class="home-nav">
+        <a href="#top">Home</a>
+        <a href="#pillars">Subjects</a>
+        <a href="#articles">Articles</a>
+        <a href="#calculators">Calculators</a>
+        <a href="#labs">Labs</a>
+        <a href="#roadmaps">Roadmaps</a>
+        <a href="#glossary">Glossary</a>
+      </nav>
+
+    </div>
   </header>
 
-  <!-- NAVIGATION -->
-  <nav class="site-nav">
-    <a href="#top">Home</a>
-    <a href="#pillars">Subjects</a>
-    <a href="#mission">About</a>
-  </nav>
+  <main>
 
-  <main class="container">
+    <section class="hero-section">
+      <div class="hero-inner">
 
-    <!-- HERO SECTION -->
-    <section class="hero">
-      <h2>Welcome to Economics & Finance Academy</h2>
+        <div class="hero-tag">
+          Your Learning Journey Starts Here
+        </div>
 
-      <p>
-        Explore the world of economics and finance through
-        structured lessons, practical examples, interactive
-        learning and professional knowledge.
-      </p>
+        <h2>Understand the World of Economics & Finance</h2>
 
-      <a href="#pillars" class="button">Explore Subjects</a>
-    </section>
+        <p>
+          Build strong financial knowledge through structured
+          lessons, practical examples, interactive experiments,
+          calculations and real-world applications.
+        </p>
 
-    <!-- LEARNING PILLARS -->
-    <section id="pillars">
-
-      <h2 class="section-title">Our Seven Learning Pillars</h2>
-
-      <div class="card-grid">
-
-        <article class="card">
-          <h3>1. Economics</h3>
-          <p>
-            Understand microeconomics, macroeconomics,
-            markets, demand, supply and economic systems.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>2. Personal Finance</h3>
-          <p>
-            Learn budgeting, saving, financial planning,
-            money management and personal wealth basics.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>3. Corporate Finance</h3>
-          <p>
-            Explore business finance, capital budgeting,
-            financial decisions and corporate strategy.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>4. Financial Markets & Investing</h3>
-          <p>
-            Understand stock markets, bonds, investment
-            principles, portfolios and market behaviour.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>5. Accounting & Valuation</h3>
-          <p>
-            Learn accounting fundamentals, financial
-            statements, business valuation and analysis.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>6. Banking, Credit & Monetary Policy</h3>
-          <p>
-            Explore banking systems, loans, credit,
-            central banks and monetary policy.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>7. Risk & Derivatives</h3>
-          <p>
-            Understand financial risk, risk management,
-            derivatives and their applications.
-          </p>
-        </article>
+        <a href="#pillars" class="hero-button">
+          Explore Learning Pillars →
+        </a>
 
       </div>
     </section>
 
-    <!-- MISSION -->
-    <section id="mission">
+    <div class="home-container">
 
-      <h2 class="section-title">Our Mission</h2>
+      <section class="search-panel">
+        <div class="section-heading">
+          <h2>Explore the Academy</h2>
+          <p>Search the learning topics and resources shown on this homepage.</p>
+        </div>
 
-      <div class="card">
-        <p>
-          Our mission is to make economics and finance
-          understandable, practical and accessible through
-          structured educational resources.
+        <input
+          type="search"
+          id="academySearch"
+          placeholder="Search economics, investing, banking..."
+          aria-label="Search academy topics"
+        >
+
+        <p id="noResults" class="no-results">
+          No matching homepage topics found.
         </p>
+      </section>
 
-        <p>
-          We aim to connect theoretical knowledge with
-          real-world applications and develop strong
-          financial understanding.
-        </p>
-      </div>
+      <section id="pillars" class="resource-section">
+        <div class="section-heading">
+          <h2>Our Seven Learning Pillars</h2>
+          <p>Seven major areas designed to build your knowledge step by step.</p>
+        </div>
 
-    </section>
+        <div class="home-grid searchable">
+
+          <article class="home-card" data-search="economics micro macro demand supply markets">
+            <span class="number">PILLAR 01</span>
+            <h3>Economics</h3>
+            <p>Explore scarcity, opportunity cost, demand, supply, markets and macroeconomics.</p>
+          </article>
+
+          <article class="home-card" data-search="personal finance money saving budgeting">
+            <span class="number">PILLAR 02</span>
+            <h3>Personal Finance</h3>
+            <p>Understand money management, budgeting, saving, interest and financial planning.</p>
+          </article>
+
+          <article class="home-card" data-search="corporate finance business company capital">
+            <span class="number">PILLAR 03</span>
+            <h3>Corporate Finance</h3>
+            <p>Learn business finance, capital budgeting, financing decisions and company strategy.</p>
+          </article>
+
+          <article class="home-card" data-search="financial markets investing stocks bonds portfolio">
+            <span class="number">PILLAR 04</span>
+            <h3>Financial Markets & Investing</h3>
+            <p>Discover stocks, bonds, portfolios, investment principles and market behaviour.</p>
+          </article>
+
+          <article class="home-card" data-search="accounting valuation statements">
+            <span class="number">PILLAR 05</span>
+            <h3>Accounting & Valuation</h3>
+            <p>Understand financial statements, accounting fundamentals and business valuation.</p>
+          </article>
+
+          <article class="home-card" data-search="banking credit monetary policy central bank">
+            <span class="number">PILLAR 06</span>
+            <h3>Banking, Credit & Monetary Policy</h3>
+            <p>Explore banking systems, credit, loans and central bank policies.</p>
+          </article>
+
+          <article class="home-card" data-search="risk derivatives options financial risk">
+            <span class="number">PILLAR 07</span>
+            <h3>Risk & Derivatives</h3>
+            <p>Learn risk management, derivatives, financial uncertainty and their applications.</p>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="articles" class="resource-section">
+        <div class="section-heading">
+          <h2>Learning Articles</h2>
+          <p>Build your understanding through structured educational reading.</p>
+        </div>
+
+        <div class="home-grid searchable">
+
+          <article class="home-card" data-search="article introduction economics">
+            <span class="resource-label">Article</span>
+            <h3>Introduction to Economics</h3>
+            <p>Discover the basic economic problem and why resources are scarce.</p>
+          </article>
+
+          <article class="home-card" data-search="article opportunity cost">
+            <span class="resource-label">Article</span>
+            <h3>Opportunity Cost</h3>
+            <p>Understand the value of the next best alternative.</p>
+          </article>
+
+          <article class="home-card" data-search="article supply demand">
+            <span class="resource-label">Article</span>
+            <h3>Demand and Supply</h3>
+            <p>Explore how markets determine prices and quantities.</p>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="calculators" class="resource-section">
+        <div class="section-heading">
+          <h2>Financial Calculators</h2>
+          <p>Learn financial formulas through practical numerical examples.</p>
+        </div>
+
+        <div class="home-grid searchable">
+
+          <article class="home-card" data-search="calculator compound interest">
+            <span class="resource-label">Calculator</span>
+            <h3>Compound Interest</h3>
+            <p>Understand how money can grow through compounding.</p>
+          </article>
+
+          <article class="home-card" data-search="calculator inflation">
+            <span class="resource-label">Calculator</span>
+            <h3>Inflation Calculator</h3>
+            <p>Explore changes in purchasing power over time.</p>
+          </article>
+
+          <article class="home-card" data-search="calculator gdp growth">
+            <span class="resource-label">Calculator</span>
+            <h3>GDP Growth Rate</h3>
+            <p>Understand how economic growth is calculated.</p>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="labs" class="resource-section">
+        <div class="section-heading">
+          <h2>Interactive Learning Labs</h2>
+          <p>Experiment with economic and financial concepts using interactive models.</p>
+        </div>
+
+        <div class="home-grid searchable">
+
+          <article class="home-card" data-search="lab supply demand equilibrium">
+            <span class="resource-label">Interactive Lab</span>
+            <h3>Supply & Demand Simulator</h3>
+            <p>Explore how changes in demand and supply affect market equilibrium.</p>
+          </article>
+
+          <article class="home-card" data-search="lab compound interest growth">
+            <span class="resource-label">Interactive Lab</span>
+            <h3>Compound Growth Explorer</h3>
+            <p>Study the effect of time and interest on money growth.</p>
+          </article>
+
+          <article class="home-card" data-search="lab inflation purchasing power">
+            <span class="resource-label">Interactive Lab</span>
+            <h3>Purchasing Power Explorer</h3>
+            <p>Understand how inflation changes the value of money.</p>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="roadmaps" class="resource-section">
+        <div class="roadmap-panel">
+          <h2>Structured Learning Roadmaps</h2>
+          <p>
+            Follow a structured path from beginner concepts
+            towards advanced economics and finance topics.
+            Learn progressively instead of studying randomly.
+          </p>
+          <a href="#pillars">Explore the seven learning pillars →</a>
+        </div>
+      </section>
+
+      <section id="glossary" class="resource-section">
+        <div class="section-heading">
+          <h2>Financial Glossary</h2>
+          <p>Learn important economics and finance terminology.</p>
+        </div>
+
+        <div class="home-grid searchable">
+
+          <article class="home-card" data-search="glossary inflation">
+            <h3>Inflation</h3>
+            <p>A general increase in the prices of goods and services over time.</p>
+          </article>
+
+          <article class="home-card" data-search="glossary opportunity cost">
+            <h3>Opportunity Cost</h3>
+            <p>The value of the next best alternative that is given up.</p>
+          </article>
+
+          <article class="home-card" data-search="glossary compound interest">
+            <h3>Compound Interest</h3>
+            <p>Interest calculated on the original amount and accumulated interest.</p>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="resource-section">
+        <div class="section-heading">
+          <h2>Our Learning Methodology</h2>
+          <p>We connect theory with practical understanding.</p>
+        </div>
+
+        <div class="methodology">
+          <p><strong>01. Intuition:</strong> Understand the basic idea.</p>
+          <p><strong>02. Real-world example:</strong> Connect the concept with everyday life.</p>
+          <p><strong>03. Visual explanation:</strong> Learn through charts and diagrams.</p>
+          <p><strong>04. Formula:</strong> Understand the mathematical foundation.</p>
+          <p><strong>05. Experiment:</strong> Explore how changing inputs affects results.</p>
+          <p><strong>06. Application:</strong> Connect learning with professional situations.</p>
+        </div>
+      </section>
+
+    </div>
 
   </main>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <p>Economics & Finance Academy</p>
+  <footer class="home-footer">
+    <h2>Economics & Finance Academy</h2>
     <p>Learn. Understand. Apply.</p>
-    <p>&copy; 2026 Economics & Finance Academy</p>
+    <p>Educational platform for economics and financial knowledge.</p>
+    <p>All content is for educational purposes.</p>
+    <p>© 2026 Economics & Finance Academy</p>
   </footer>
+
+  <script>
+    const searchInput = document.getElementById("academySearch");
+    const searchableCards = document.querySelectorAll(".searchable .home-card");
+    const noResults = document.getElementById("noResults");
+
+    searchInput.addEventListener("input", function () {
+      const query = this.value.toLowerCase().trim();
+      let visibleCount = 0;
+
+      searchableCards.forEach(function (card) {
+        const content =
+          card.innerText.toLowerCase() + " " +
+          (card.dataset.search || "");
+
+        const match = content.includes(query);
+
+        card.style.display = match ? "" : "none";
+
+        if (match) visibleCount++;
+      });
+
+      noResults.style.display =
+        visibleCount === 0 ? "block" : "none";
+    });
+  </script>
 
 </body>
 </html>
